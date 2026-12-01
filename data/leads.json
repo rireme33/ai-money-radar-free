@@ -637,5 +637,23 @@
     "added_utc": "2026-11-30T08:24:32.704149+00:00",
     "revenue_verified": false,
     "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "56134a371a5bbfa6",
+    "title": "Show HN: Kumoss – open-source AI assistant for day-2 OpenTofu and Terraform",
+    "source_url": "https://github.com/InditexTech/kumoss/tree/main",
+    "summary": "GitHub - InditexTech/kumoss: Kumoss is a developer-first assistant and harness for day-2 cloud infra… Disclosure: I work on Kumoss at Inditex. We built Kumoss for Day-2 infrastructure changes that don’t fit an existing module or golden path. The workflow is: - The user describes ",
+    "added_utc": "2026-12-01T16:05:59.481132+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "b3921273fb74c97c",
+    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+    "source_url": "https://gomodel.enterpilot.io/",
+    "summary": "In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I'm grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute",
+    "added_utc": "2026-12-01T16:05:59.481175+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
   }
 ]
