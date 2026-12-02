@@ -655,5 +655,23 @@
     "added_utc": "2026-12-01T16:05:59.481175+00:00",
     "revenue_verified": false,
     "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "1f6f1b02883200ff",
+    "title": "Show HN: OpenBridge (WIP) – Local Python Tool for AI Controls on TV and Watch",
+    "source_url": "https://github.com/toskaman/openbridge",
+    "summary": "Article URL: https://github.com/toskaman/openbridge Comments URL: https://news.ycombinator.com/item?id=50734444 Points: 2 # Comments: 1",
+    "added_utc": "2026-12-02T21:36:30.146839+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "bf8986a94fc0b9b6",
+    "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+    "source_url": "https://codefloe.com/yeikoff/pipiti",
+    "summary": "Under the heavy push to adopt generative A.I, I saw my colleagues using their personal Claude subscription to edit PowerPoint presentations. This is not an allowed tool in our company and a clear risk: we use PowerPoint to write most documentation, including contracts and reports",
+    "added_utc": "2026-12-02T21:36:30.146946+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
   }
 ]
