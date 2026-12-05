@@ -691,5 +691,14 @@
     "added_utc": "2026-12-04T01:06:07.939068+00:00",
     "revenue_verified": false,
     "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "7db77af4b93f735c",
+    "title": "Show HN: Lord of the Maps",
+    "source_url": "https://alanvillalobos.github.io/lord-of-the-maps/",
+    "summary": "I’ve always wanted to delve into stylizing maps, but never really made the time to learn. So, for the last couple evenings (possibly prompted by watching season 3 of Rings of Power), I Claude-coded my way through a tool I’ve always wanted: A way to imagine your local surroundings",
+    "added_utc": "2026-12-05T07:47:05.255010+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
   }
 ]
