@@ -790,5 +790,23 @@
     "added_utc": "2026-12-13T13:28:56.380894+00:00",
     "revenue_verified": false,
     "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "c9b5a9a09b4f2f0f",
+    "title": "Show HN: Purr – review tool for AI generated code",
+    "source_url": "https://github.com/tautvilas/purr",
+    "summary": "Article URL: https://github.com/tautvilas/purr Comments URL: https://news.ycombinator.com/item?id=50908330 Points: 2 # Comments: 0",
+    "added_utc": "2026-12-15T19:32:23.600542+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "ccfed2ae526675d9",
+    "title": "Show HN: Shared context across Gemini, Claude, ChatGPT (web and GUI and CLI)",
+    "source_url": "https://sklo.app",
+    "summary": "Article URL: https://sklo.app Comments URL: https://news.ycombinator.com/item?id=50908020 Points: 3 # Comments: 1",
+    "added_utc": "2026-12-15T19:32:23.600672+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
   }
 ]
