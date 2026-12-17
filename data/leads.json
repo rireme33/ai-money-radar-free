@@ -817,5 +817,23 @@
     "added_utc": "2026-12-16T11:44:49.009446+00:00",
     "revenue_verified": false,
     "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "34b0637004b53bfb",
+    "title": "Show HN: Microapps, open-source desktop app sandbox for Agent built apps",
+    "source_url": "https://github.com/RohitEdathil/microapps",
+    "summary": "Article URL: https://github.com/RohitEdathil/microapps Comments URL: https://news.ycombinator.com/item?id=50930828 Points: 1 # Comments: 2",
+    "added_utc": "2026-12-17T05:53:25.557982+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "5362987c547149c8",
+    "title": "Show HN: CollectivvsA, an open-source E2EE tool for early workplace organizing",
+    "source_url": "https://collectivvsa.com/",
+    "summary": "Hi HN, I built CollectivvsA, a web tool for facilitating the initial phase of workplace organizing. About me: research engineer based in the Bay Area, working in a science facility. With all its drawbacks, this LLM coding era gave me the free-time bandwidth and full stack reach t",
+    "added_utc": "2026-12-17T05:53:25.558168+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
   }
 ]
