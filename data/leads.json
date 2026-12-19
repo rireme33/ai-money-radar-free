@@ -862,5 +862,41 @@
     "added_utc": "2026-12-18T05:24:12.129079+00:00",
     "revenue_verified": false,
     "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "33563b36fb984528",
+    "title": "Show HN: Harness bugs breaking local coding agents (348 runs on 12 OSS models)",
+    "source_url": "https://omher.app/docs/local-models/",
+    "summary": "Article URL: https://omher.app/docs/local-models/ Comments URL: https://news.ycombinator.com/item?id=50961338 Points: 1 # Comments: 0",
+    "added_utc": "2026-12-19T05:13:56.600872+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "26a872162256d6cd",
+    "title": "Show HN: Agentsplit.net – open-source agent-native Splitwise alternative",
+    "source_url": "https://agentsplit.net",
+    "summary": "Hello HN. I for one am embracing the end of SaaS. I've always thought Splitwise's paid plan was completely unreasonable and I think no one should have to pay for a service as simple as splitting expenses. Agents are eating all software, and they deserve to have first-party, nativ",
+    "added_utc": "2026-12-19T05:13:56.601014+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "139533886ece5916",
+    "title": "Show HN: Contextlift, a zero-LLM SQL trap X-ray and eval tool for agents",
+    "source_url": "https://github.com/moutasemalakkad/context-lift",
+    "summary": "Article URL: https://github.com/moutasemalakkad/context-lift Comments URL: https://news.ycombinator.com/item?id=50958775 Points: 1 # Comments: 0",
+    "added_utc": "2026-12-19T05:13:56.601096+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "cfd325701f325ffb",
+    "title": "Show HN: AutoInsuranceBench – 22% score from Muse, Instinct, Hark",
+    "source_url": "https://go-foresee.com/blog/autoinsurancebench",
+    "summary": "AI assistants should be able to buy you home & auto insurance - so we built a benchmark to measure how good they are at it. One reason this is hard is that insurance carriers often do not want to make prices available to customers! The biggest carriers with the best brands see pr",
+    "added_utc": "2026-12-19T05:13:56.601174+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
   }
 ]
