@@ -898,5 +898,23 @@
     "added_utc": "2026-12-19T05:13:56.601174+00:00",
     "revenue_verified": false,
     "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "407152952f16508f",
+    "title": "Show HN: Par – run many shell commands in one agent tool call, ~98% fewer tokens",
+    "source_url": "https://github.com/ravegoth/agentic-par",
+    "summary": "Article URL: https://github.com/ravegoth/agentic-par Comments URL: https://news.ycombinator.com/item?id=50972858 Points: 2 # Comments: 0",
+    "added_utc": "2026-12-20T05:01:25.879617+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "4702760f21a3f270",
+    "title": "Show HN: Agent Harness for Mobile App Back Ends, Open Source",
+    "source_url": "https://github.com/odtboun/app-harness",
+    "summary": "Hi HN! Coding agents already have a harness. I believe consumer AI apps are heading for a similar shape (Muse, Instinct, Grokbot, whatever the next one is), but they can't borrow a coding harness. They have different priorities, so I think mobile consumer apps need their own agen",
+    "added_utc": "2026-12-20T05:01:25.879700+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
   }
 ]
