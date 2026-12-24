@@ -934,5 +934,32 @@
     "added_utc": "2026-12-22T06:44:31.348793+00:00",
     "revenue_verified": false,
     "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "e92c35fdd08bcc80",
+    "title": "Show HN: S.H.I.T. a tool to work on specs with agents",
+    "source_url": "https://shit.observer",
+    "summary": "I built this to scratch my own itch while working on plans/specs with coding harnesses. I now use it daily now for personal and work projects and don't plan to monetize it. Hope it helps someone else! Comments URL: https://news.ycombinator.com/item?id=51032832 Points: 1 # Comment",
+    "added_utc": "2026-12-24T06:06:06.215648+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "b2b054e4aaa5a13c",
+    "title": "Show HN: AI agents paid wrong invoices, then told us the prices matched",
+    "source_url": "https://github.com/duelpointai/duelpoint-bench",
+    "summary": "Article URL: https://github.com/duelpointai/duelpoint-bench Comments URL: https://news.ycombinator.com/item?id=51032534 Points: 4 # Comments: 1",
+    "added_utc": "2026-12-24T06:06:06.215730+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
+  },
+  {
+    "id": "5597e6fb6693ebc1",
+    "title": "Show HN: Trama – A desktop app to review Claude Code plans as a graph",
+    "source_url": "https://github.com/marciocadev/trama",
+    "summary": "Article URL: https://github.com/marciocadev/trama Comments URL: https://news.ycombinator.com/item?id=51032168 Points: 2 # Comments: 0",
+    "added_utc": "2026-12-24T06:06:06.215754+00:00",
+    "revenue_verified": false,
+    "note": "収益情報・商品としての需要は未検証"
   }
 ]
